@@ -11,10 +11,12 @@ patches:
 
 images:
   - name: ghcr.io/glauciolabs/finance-bff
-    newTag: 9abb17c
-    digest: sha256:6a6460f28b3ca9fd11618e6e54367d37c72cb01cb3c76dec1f83368f68c0ad29
+    newTag: 895bddac
+    digest: sha256:483d5dbcf6120445017a0af6a572fc5edce0b8ae8aa70e3153c967daa04c46cb
   - name: ghcr.io/glauciolabs/finance-core-api
-    newTag: v2-bills-v2
+    newTag: 38b2d6e
+    digest: sha256:0b8c2ea691f1f864032b0de9b0d5a6b584a985ee7d73c550aaca4d3ae10da7ab
   - name: ghcr.io/glauciocampos/finance-core-api
     newName: ghcr.io/glauciolabs/finance-core-api
-    newTag: v2-bills-v2
+    newTag: 38b2d6e
+    digest: sha256:0b8c2ea691f1f864032b0de9b0d5a6b584a985ee7d73c550aaca4d3ae10da7ab
