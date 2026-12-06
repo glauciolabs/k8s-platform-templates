@@ -12,7 +12,7 @@ patches:
 images:
   - name: ghcr.io/glauciolabs/finance-bff
     newTag: 1d70f0e
-    digest: sha256:2f5e5786c8f73bc90798010aae37502cdda650c31fd330a759f52d90485a82a0
+    digest: sha256:031033abaf6128fe96bc2a395d8d76a71f2ee02892ac3189e36033d1b3ebc3e9
   - name: ghcr.io/glauciolabs/finance-core-api
     newTag: v2-bills-v2
   - name: ghcr.io/glauciocampos/finance-core-api
