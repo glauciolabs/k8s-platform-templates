@@ -13,5 +13,5 @@ patches:
   - path: deployment.yaml
 images:
   - name: ghcr.io/glauciolabs/finance-openfinance
-    newTag: 4dc192a
-    digest: sha256:fe90839bdf7d2e82c86ae36bffed4ed740bbc66165eb171fa873d152f330083a
+    newTag: ce98a66
+    digest: sha256:fcb14b9fdf045227708e21b7dc48b9c79c0a1afd732389dbb95d0bd51b4dd104
