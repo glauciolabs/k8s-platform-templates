@@ -14,9 +14,9 @@ images:
     newTag: 895bddac
     digest: sha256:483d5dbcf6120445017a0af6a572fc5edce0b8ae8aa70e3153c967daa04c46cb
   - name: ghcr.io/glauciolabs/finance-core-api
-    newTag: 38b2d6e
-    digest: sha256:0b8c2ea691f1f864032b0de9b0d5a6b584a985ee7d73c550aaca4d3ae10da7ab
+    newTag: 99e4517
+    digest: sha256:2de7aade4ddd00c18362a4cc6a57eb49c9c5951d6bd93dd9327ea9ef3668d38a
   - name: ghcr.io/glauciocampos/finance-core-api
     newName: ghcr.io/glauciolabs/finance-core-api
-    newTag: 38b2d6e
-    digest: sha256:0b8c2ea691f1f864032b0de9b0d5a6b584a985ee7d73c550aaca4d3ae10da7ab
+    newTag: 99e4517
+    digest: sha256:2de7aade4ddd00c18362a4cc6a57eb49c9c5951d6bd93dd9327ea9ef3668d38a
