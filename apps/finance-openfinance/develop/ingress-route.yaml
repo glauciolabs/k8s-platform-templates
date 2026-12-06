@@ -7,9 +7,9 @@ spec:
     - websecure
   routes:
     - kind: Rule
-      match: "Host(`finance.glauciolabs.work`) && Path(`/api/v1/integrations/pluggy/webhook`) && Method(`POST`)"
+      match: "Host(`pluggy-webhook.glauciolabs.work`) && Path(`/api/v1/integrations/pluggy/webhook`) && Method(`POST`)"
       services:
         - name: finance-openfinance-app
           port: 80
   tls:
-    secretName: finance-bff-tls
+    secretName: pluggy-webhook-tls
